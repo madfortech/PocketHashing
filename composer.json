@@ -1,0 +1,24 @@
+{
+    "name": "pocketphp/pockethashing",
+    "description": "A simple password hashing library for pocketphp boilerplate",
+    "keywords": ["password", "hashing", "security", "authentication"],
+
+    "authors": [
+        {
+            "name": "Himanshu Nishad"
+        }
+    ],
+
+    "version": "1.0.0-dev",
+    "autoload": {
+        "psr-4": {
+            "PocketHashing\\": "src/"
+        }
+    },
+  
+    "require": {
+        "php": ">=8.2"
+    },
+
+    "minimum-stability": "dev"
+}
