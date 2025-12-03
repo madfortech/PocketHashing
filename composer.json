@@ -20,5 +20,15 @@
         "php": ">=8.2"
     },
 
-    "minimum-stability": "dev"
+    "repositories": [
+    {
+        "type": "vcs",
+        "url": "https://github.com/madfortech/PocketTesting"
+    }
+    ],
+
+    "minimum-stability": "dev",
+    "require-dev": {
+        "pocketphp/pocket-testing": "dev-main"
+    }
 }

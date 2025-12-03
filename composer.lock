@@ -1,0 +1,69 @@
+{
+    "_readme": [
+        "This file locks the dependencies of your project to a known state",
+        "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
+        "This file is @generated automatically"
+    ],
+    "content-hash": "6fd43f485413b062de27679089e5c041",
+    "packages": [],
+    "packages-dev": [
+        {
+            "name": "pocketphp/pocket-testing",
+            "version": "dev-main",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/madfortech/PocketTesting.git",
+                "reference": "7e87fddd6a07d07e451e92b15e2c4b691cd3b746"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/madfortech/PocketTesting/zipball/7e87fddd6a07d07e451e92b15e2c4b691cd3b746",
+                "reference": "7e87fddd6a07d07e451e92b15e2c4b691cd3b746",
+                "shasum": ""
+            },
+            "require": {
+                "php": ">=8.2"
+            },
+            "default-branch": true,
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "PocketTesting\\": "src/"
+                }
+            },
+            "autoload-dev": {
+                "psr-4": {
+                    "PocketTesting\\Tests\\": "tests/"
+                }
+            },
+            "authors": [
+                {
+                    "name": "Himanshu Nishad"
+                }
+            ],
+            "description": "Lightweight testing library for PocketPHP boiler plate",
+            "keywords": [
+                "pocketphp",
+                "testing",
+                "testing library"
+            ],
+            "support": {
+                "source": "https://github.com/madfortech/PocketTesting/tree/main",
+                "issues": "https://github.com/madfortech/PocketTesting/issues"
+            },
+            "time": "2025-12-03T12:10:29+00:00"
+        }
+    ],
+    "aliases": [],
+    "minimum-stability": "dev",
+    "stability-flags": {
+        "pocketphp/pocket-testing": 20
+    },
+    "prefer-stable": false,
+    "prefer-lowest": false,
+    "platform": {
+        "php": ">=8.2"
+    },
+    "platform-dev": {},
+    "plugin-api-version": "2.9.0"
+}
