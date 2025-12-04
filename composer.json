@@ -9,7 +9,6 @@
         }
     ],
 
-    "version": "1.0.1-alpha",
     "autoload": {
         "psr-4": {
             "PocketHashing\\": "src/"
@@ -27,7 +26,7 @@
     }
     ],
 
-    "minimum-stability": "dev",
+    "minimum-stability": "alpha",
     "require-dev": {
         "pocketphp/pocket-testing": "dev-main"
     }
